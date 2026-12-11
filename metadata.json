@@ -1,0 +1,6 @@
+{
+  "name": "Allo Innoware — Recurring Ops & Escalation Engine",
+  "description": "Google Sheets-based recurring task tracking, single-point employee pending report, same-day manager alerts, and automated leadership escalation system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
